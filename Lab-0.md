@@ -1,5 +1,7 @@
 ## Due: 
 
+**This may look familiar to some of you but there is more to it because we are working with large files.  Please make sure you don't just do what you did before!  Read instructions carefully and follow them**
+
 This lab is not worth any marks but it goes through the process of setting up the repositories for submitting your labs and assignments.
 
 ### Create a private repository (repo for short) for the course.
@@ -17,24 +19,14 @@ This lab is not worth any marks but it goes through the process of setting up th
 
 NOTE: We will only look at work in the repos created through the method described above.  If you create your own repository under your account, we will not grade that work.  If you create public repository to host your work that will be a violation of academic policy (ie cheating) so don't do that.
 
-### Creating a .gitignore and README file
+### Creating a  and README file
 
 When you go to your repo you should see something similar to the following:
 ![](https://scs.senecac.on.ca/~catherine.leung/img/lab0-a.png)
 
-Your repo is currently empty.  Start by creating a .gitignore file.  This file will help prevent you from accidentally uploading binaries (executables, object files, etc.).  git does not handle binaries well and you should always avoid accidentally uploading them into your repo as it will make it slower for you to clone/push/pull.  
+Your repo is currently empty.  Start by creating a 
 
-* click the .gitignore link in the first box
-![](https://scs.senecac.on.ca/~catherine.leung/img/lab0-b.png)
-* this will bring up an editor in the browser.  Type the following into the editing menu:
-```
-a.out
-*.exe
-*.obj
-*.o
-*.jpg
-*.png
-```
+
 Feel free to add other binaries that you don't want git to track.  this is essentially just a list of files that git will not store a history of.
 * save the file by hitting the green button at the bottom
 ![](https://scs.senecac.on.ca/~catherine.leung/img/lab0-f.png)
