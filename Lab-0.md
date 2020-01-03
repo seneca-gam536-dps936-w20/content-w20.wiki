@@ -1,4 +1,4 @@
-## Due: Friday, September 13
+## Due: 
 
 This lab is not worth any marks but it goes through the process of setting up the repositories for submitting your labs and assignments.
 
@@ -12,7 +12,7 @@ This lab is not worth any marks but it goes through the process of setting up th
 
 ![](https://scs.senecac.on.ca/~catherine.leung/img/lab0-g.png)
 
-3. Go to https://github.com/seneca-btp500f19
+3. Go to https://github.com/seneca-gam536-dps936-w20
   * You will now see two repos, one for the course (btp500-f19) and one named f19labs-***your name***.  The repo named after you, is your private repo.  This repository can not be seen by other students.  It is what you will use for all your labs
 
 NOTE: We will only look at work in the repos created through the method described above.  If you create your own repository under your account, we will not grade that work.  If you create public repository to host your work that will be a violation of academic policy (ie cheating) so don't do that.
