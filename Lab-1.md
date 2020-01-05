@@ -38,7 +38,7 @@ The other parameters such as number of sides and number of segments can be glean
 
 In this part of the lab we will create a simple model of a plane.  Note that the steps do not necessarily have to be done in exactly this order.
 
-* start by creating a stick where the LXWXH ratios are 4:1:1 (thus if length was 80 units, then width and height would be 20 units each).  The stick should have 4 length segments
+* start by creating a stick where the L:W:H ratios are 4:1:1 (thus if length was 80 units, then width and height would be 20 units each).  The stick should have 4 length segments
 * select and lift the edge separating the front most square and the second square on the top. 
 * connect the edges that form the second square from the front on both sides and extrude the bottom rectangle of that square
 * connect the edges that form the last square.  Do this on both sides.  move these edges up so that the top rectangle is smaller than the bottom one. Extrude these top rectangles
