@@ -63,4 +63,5 @@ Hot keys (max has a ton of hotkeys... here are the ones that might be useful to 
 * f3 - toggles shaded and wired only view
 * f4 - toggles show edges
 
+part B: [Video](https://youtu.be/mER4eAyENcc)
 
