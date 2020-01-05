@@ -23,7 +23,7 @@ Using the orthographic train image you made (or drew) in part 1, build the model
 
 ## Grading:
 
-* Part 1: completed, not completed only.  either 0 or 5.
+* Part 1: completed, not completed by end of class, Jan 17.  either 0 or 5.
 * Part 2: When you complete part 1, you will be given a triangle budget for your model (depends on complexity).  Your grade will be calculated as follows:
 
 * 30 marks - how closely does the model match the original art asset.  Generally all the major features should be there and recognizable.
