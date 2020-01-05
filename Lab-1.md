@@ -46,5 +46,21 @@ In this part of the lab we will create a simple model of a plane.  Note that the
 * using the scale and move operators adjust the extruded faces so that the wings and fins look about right for a plane (it will still look really chunky
 * Apply a mesh smooth modifier to the object, use classic subdivision 3 or 4 iterations.
 
+### Useful notes and references:
+
+* if the shading (colours) look wrong, make sure you are in model assist rendering mode.
+* right clicking on the spinners in the status bars sets the value to 0.  Thus, you can use it to easily centre any object by selecting it, switching to the move operator and right clicking on spinners
+* You can clone any object by holding the shift key and dragging the object away with the move operator (create a copy)
+* once an object is created, you will often not be able to alter it in the creation tab but instead must go to the modify tab to change the object
+
+Hot keys (max has a ton of hotkeys... here are the ones that might be useful to you for this lab:
+
+* w - move manipulator
+* e - rotate manipulator
+* r - scale manipulator
+(reasoning behind this I think is because the buttons are ordered in the main tool bar from left to right as move, rotate, scale... so w,e,r are beside each other on qwerty key board)
+* alt-w - toggles between maximizing active viewport and switching back to multiviewport view
+* f3 - toggles shaded and wired only view
+* f4 - toggles show edges
 
 
