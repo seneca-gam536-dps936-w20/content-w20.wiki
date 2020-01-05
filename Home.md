@@ -14,18 +14,19 @@
 * [Lab 8](Lab-8)
 * [Lab 9](Lab-9)
 
-## assignments
+## Assignments
 
 * [Project Overview](project-overview)
 * [Assignment 1](assignment-1)
 * [Assignment 2](assignment-2)
 * [Assignment 3](assignment-3)
 
-## resources
+## Resources
 
 
 
 ## Exam Review:
+
 
 ## Other Documents
 
