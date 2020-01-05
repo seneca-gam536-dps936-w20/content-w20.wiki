@@ -1,5 +1,5 @@
-
-# Part 1 (5 marks): Due Jan 17
+## Due Dates: part 1: Jan 17, part 2: Feb 7
+## Part 1 (5 marks): Due Jan 17
 
 This first part of the assignment is about planning and preparation.  This part of the assignment requires two pieces of 2D art work.  It can be completed any time before Jan 17 and will simply be graded as done or not done.  You will need to show me the following:
 
@@ -15,7 +15,7 @@ This first part of the assignment is about planning and preparation.  This part 
 
 You may need to alter this plan to make it look good at the end but I'd like you to have a plan in mind when you begin to build your project.
 
-# Part 2 (95 marks)
+## Part 2 (95 marks)
 
 Even if you don't complete part 1 on time, you must still find an orthographic image of a steam engine.  Once you have made this decision please show me so that you can get a triangle budget.
 
