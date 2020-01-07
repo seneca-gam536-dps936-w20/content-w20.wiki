@@ -11,7 +11,7 @@
 
 ## Subject notes
 
-
+[notes](https://catherine-leung.gitbook.io/game-content-creation)
 
 Note that the above notes are currently only available electronically (no offline mode yet).
 
