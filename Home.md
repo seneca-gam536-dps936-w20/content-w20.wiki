@@ -1,5 +1,5 @@
 * [Course Addenda](Course-Addenda)
-* [Course Notes]()
+* [Course Notes](https://catherine-leung.gitbook.io/game-content-creation/)
 
 
 ## Labs
