@@ -15,56 +15,13 @@ This lab is not worth any marks but it goes through the process of setting up th
 ![](https://scs.senecac.on.ca/~catherine.leung/img/lab0-g.png)
 
 3. Go to https://github.com/seneca-gam536-dps936-w20
-  * You will now see two repos, one for the course (btp500-f19) and one named f19labs-***your name***.  The repo named after you, is your private repo.  This repository can not be seen by other students.  It is what you will use for all your labs
+  * You will now see two repos, one for the course (seneca-gam536-dps936-w20) and one named labs-***your name***.  The repo named after you, is your private repo.  This repository can not be seen by other students.  It is what you will use for all your labs
 
 NOTE: We will only look at work in the repos created through the method described above.  If you create your own repository under your account, we will not grade that work.  If you create public repository to host your work that will be a violation of academic policy (ie cheating) so don't do that.
 
-### Creating a  and README file
-
-When you go to your repo you should see something similar to the following:
-![](https://scs.senecac.on.ca/~catherine.leung/img/lab0-a.png)
-
-Your repo is currently empty.  Start by creating a 
 
 
-Feel free to add other binaries that you don't want git to track.  this is essentially just a list of files that git will not store a history of.
-* save the file by hitting the green button at the bottom
-![](https://scs.senecac.on.ca/~catherine.leung/img/lab0-f.png)
-* this will bring you back into a page with your code tab open.  You will see something like this:
-![](https://scs.senecac.on.ca/~catherine.leung/img/lab0-c.png)
-* hit the link at the top of that page that says f19labs-***yourname***
 
-* this will bring you to a screen that looks like this:
-![](https://scs.senecac.on.ca/~catherine.leung/img/lab0-d.png)
-* hit the ```Add a README``` button.
-![](https://scs.senecac.on.ca/~catherine.leung/img/lab0-e.png)
-* Edit the file by putting in:
-  * your name
-  * seneca userid
-
-* save the file.  
-
-when you go back to your repos code tab, you should now see two files in your repo.  A .gitignore and a README.md
-
-### Setting up your matrix environment
-
-* Create a folder called btp500 (mkdir btp500)
-* cd into the btp500 folder (cd btp500)
-* https clones will work on the new matrix cluster and its probably simpler to do.  You will have to supplies credentials everytime though so that could be annoying.  You may want to consider doing a [proper ssh setup](https://help.github.com/articles/about-ssh/) and cloning through ssh instead.
-* clone the btp500-f19 repository (as you are only pulling from this repo, it probably matters less if you use https or ssh): 
-  * [using ssh](git clone git@github.com:seneca-btp500f19/btp500-f19.git)
-  * [using https](git clone https://github.com/seneca-btp500f19/btp500-f19.git)
-* clone your own repository (this one you should probably use ssh... but it is extra initial work to get it setup.  I'll leave the choice to you.
-  * click the green "clone or download button"
-  * this opens a window that is titled either "Clone with HTTTPS" or "Clone with SSH".  hit the link to right if you want the other one.
-  * click button to copy the uri from that window
-  * in your matrix account (make sure you are NOT inside btp500-f19 folder.  You should be in ~/btp500) type:
-   ```git clone ```
-  * paste the uri from github after the space following 'clone'
-
-* If you completed this properly, you will now have the following on matrix:
-  * ~/btp500/btp500-f19
-  * ~/btp500/f19labs-***yourname***
 
 * check that you did this properly.
 
