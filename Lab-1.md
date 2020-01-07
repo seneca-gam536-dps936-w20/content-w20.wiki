@@ -46,7 +46,7 @@ In this part of the lab we will create a simple model of a plane.  Note that the
 * using the scale and move operators adjust the extruded faces so that the wings and fins look about right for a plane (it will still look really chunky
 * Apply a mesh smooth modifier to the object, use classic subdivision 3 or 4 iterations.
 
-### Useful notes and references:
+## Useful notes and references:
 
 * if the shading (colours) look wrong, make sure you are in model assist rendering mode.
 * right clicking on the spinners in the status bars sets the value to 0.  Thus, you can use it to easily centre any object by selecting it, switching to the move operator and right clicking on spinners
