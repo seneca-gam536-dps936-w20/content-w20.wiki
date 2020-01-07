@@ -18,7 +18,7 @@
 
 In this first part of the lab we will create a castle using various shapes
 
-
+![image of castle](https://seneca-gam536-dps936-w20.github.io/content-w20/lab1.png)
 
 The castle is centred at the origin.
 
