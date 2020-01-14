@@ -4,7 +4,7 @@
 
 ## Starter file
 
-* [lab2.max]()
+* [lab2.max](https://seneca-gam536-dps936-w20.github.io/content-w20/lab2.max)
 
 ## Triangle reduction
 
@@ -17,4 +17,4 @@ The amount of resources necessary to render a scene depends on how complex the s
 During the triangle reduction process it is very important to keep the following in mind:
 you cannot fundmentally change the shape entirely.. for example, the lamp is tapered.  You can't just make it a cylinder the taper must still exist... but it can be less round.
 
-Reduce to the number of triangles to no more than 2500 triangles.  
+Reduce to the number of triangles to no more than 1800 triangles.  
