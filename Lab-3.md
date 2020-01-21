@@ -1,8 +1,8 @@
 ## Starter files
 
+* [lab3.max]( https://seneca-gam536-dps936-w20.github.io/content-w20/lab3.max)
+* [unwraphelper.jpg] (https://seneca-gam536-dps936-w20.github.io/content-w20/unwraphelper.jpg)
 
-lab3.max
-unwraphelper.jpg
 
 If you wish to use your train station from lab 2, you can do so... but only if your triangles no more than about 1000 triangles... if you are a bit above 1000 (10xx) thats probably ok... any higher, and you should start with the starter file.
 
