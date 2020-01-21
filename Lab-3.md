@@ -29,6 +29,7 @@ Within the UV editor, some of the common shortcut keys like ctrl-c, ctrl-v do NO
 * once you are happy move the piece to the right of the stamp
 
 [video of above steps](https://youtu.be/SHlb3I6yFkg )
+
 When there is nothing left to left of stamp, you are done this part of the lab
 
 In class there will be demonstrations on how to do this more easily, some tips and tricks, as well as things to watch out for.
