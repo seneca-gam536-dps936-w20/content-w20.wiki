@@ -28,6 +28,7 @@ Within the UV editor, some of the common shortcut keys like ctrl-c, ctrl-v do NO
 * use the vertical scale in the uv editor to fix the stretching (every number should be in a square, not a rectangle).  View in orthographic mode to be sure your camera is looking at surface at 90 degrees without depth.   Look for the surface to look like a bunch of numbered squares.  Check to make sure the numbers are not written backwards, if they are, flip the shape.  
 * once you are happy move the piece to the right of the stamp
 
+[video of above steps](https://youtu.be/SHlb3I6yFkg )
 When there is nothing left to left of stamp, you are done this part of the lab
 
 In class there will be demonstrations on how to do this more easily, some tips and tricks, as well as things to watch out for.
