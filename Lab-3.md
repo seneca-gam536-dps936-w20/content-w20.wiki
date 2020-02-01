@@ -1,4 +1,5 @@
-## Due: Feb 7, 2020
+## Due: on or before Feb 7, 2020 in class
+
 ## Starter files
 
 * [lab3.max]( https://seneca-gam536-dps936-w20.github.io/content-w20/lab3.max)
