@@ -5,7 +5,7 @@
 In this lab we will take the stamp created in lab 3 and paint the texture over it.  If you have your own stamp you can use that, if you have not yet finished lab 3, you can use the starter file set below
 
 * [lab4.max](http://seneca-gam536-dps936-w20.github.io/content-w20/lab4.max)
-* [stamp.jpg](http://seneca-gam536-dps936-w20.github.io/content-w20/stamp.jpg)
+* [lab4stamp.jpg](http://seneca-gam536-dps936-w20.github.io/content-w20/stamp.jpg)
 
 ## Create stamp image file
 
