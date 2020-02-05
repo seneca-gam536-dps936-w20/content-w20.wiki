@@ -1,4 +1,4 @@
-## Due Dates: part 1: Jan 17, part 2: Feb 7
+## Due Dates: part 1: Jan 17, part 2: Feb 21
 ## Part 1 (5 marks): Due Jan 17
 
 This first part of the assignment is about planning and preparation.  This part of the assignment requires two pieces of 2D art work.  It can be completed any time before Jan 17 and will simply be graded as done or not done.  You will need to show me the following:
