@@ -12,7 +12,7 @@ In this lab, we will look at how to create an animation:
 
 ## Part 2 Simple animation
 
-* rotate the light pointing at sign so that it is pointing at one side of the edge of light.
+* rotate the light pointing at sign so that it is pointing at one side of the edge of light. create an animation that swings the light back and forth from one side of sign to other.
 
 ## Part 3 Create a simple plane ride
 
