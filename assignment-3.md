@@ -2,14 +2,14 @@ In this final assignment, you will put together your entire amusement park.
 
 Your amusement park must include at minimum the following:
 
-* A train ride with at least one stop (assignment 1, labs 2-4, lab 7)
+* A train ride with at least one stop (assignment 1, labs 2-4, lab 8)
   * assignment 1 train
   * labs 2-4 the train station
-  * lab 7 train track
+  * lab 8 train track
 * An animated plane ride  (from labs 1 and 5)
 * A castle (from lab 1)
 * An L-System object (assignment 2)
-* Appropriate fencing (lab 6)
+* Appropriate fencing (lab 7)
 
 Having completed the above, you will receive a grade of - 55% for DPS936 , 60% for GAM536).  (Note how the above is really just using work you have already done and placing them all into one scene).  
 
