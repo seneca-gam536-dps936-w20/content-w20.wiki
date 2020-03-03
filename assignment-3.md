@@ -14,7 +14,7 @@ Your amusement park must include at minimum the following:
 Having completed the above, you will receive a grade of - 55% for DPS936 , 60% for GAM536).  (Note how the above is really just using work you have already done and placing them all into one scene).  
 
 
-# Additions:
+## Additions:
 
 In order to receive a higher grade you will need to add to your scene... some ideas are:
 
@@ -28,7 +28,7 @@ In order to receive a higher grade you will need to add to your scene... some id
 I am open to other suggestions, please send me an email if you have any other ideas you want to do.
 
 
-### Submission
+## Submission
 
 Create a folder in your repo for your final assignment.
 In it place the following:
