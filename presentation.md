@@ -10,7 +10,7 @@ If you have special considerations of when you can do your presentation please e
 
 ## Details:
 
-* 10 minute presentation
+* 10 minute presentation (I'm timing you and I will cut you off if you go over)
 * Tour of the park: Go through and describe the rides in your park.  Feel free to make it sound like an Ad.  "At MaxWorld you will find thrills like our zooming planes!".  Be creative.  Take us on a spin.  If you wish to set up camera animations and do a live voice over that works too.
 * technical description of ONE of your features.  If you did more than the basics for assignment 3, you should describe one of the "extras".  If you did just the basics, choose the item you found most diffcult to create and talk about that.
 * Reflection: In this section, talk about your project.  Some possible questions you may want to answer (just suggestions, feel free to add/subtract to this list):
