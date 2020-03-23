@@ -20,6 +20,7 @@
 * [Assignment 1](assignment-1)
 * [Assignment 2](assignment-2)
 * [Assignment 3](assignment-3)
+* [Project Presentation](presentation)
 
 ## Resources
 
