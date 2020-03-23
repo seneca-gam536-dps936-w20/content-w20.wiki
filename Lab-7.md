@@ -14,6 +14,6 @@ The tool must allow user to enter the following parameters:
 
 The tool is to be made into a rollout tool.
 
-A picket fence segment looks something like this:
+A picket fence segment looks something like this (feel free to adjust shape, number of planks etc...this is just an example):
 
 ![](https://seneca-gam536-dps936-w20.github.io/content-w20/picketfence.png)
