@@ -64,7 +64,7 @@ More complicated L systems simply requires altering what it is that you need.
 
 ## Requirements and Grading:
 
-* A 2D Lsystem - maximum grade is 55% for DPS936, 60% for GAM536
+* A 2D Lsystem - maximum grade is 55% for DPS936, 60% for GAM536.  The system must be different than the in class demo.
 * A 3D LSystem - maximum grade of 100%
 
 Your program must include the following:
