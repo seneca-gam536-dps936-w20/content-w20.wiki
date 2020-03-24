@@ -24,6 +24,7 @@ In order to receive a higher grade you will need to add to your scene... some id
 * Another programmatically generated structure or ride... - 15%
 * Lights and details - 15%... light your scene, create lamps, create animated lights that attach to your train etc.
 * Add a rail road crossing gates and light system so that every time your train goes by, the lights activate and gates go down.
+* A different plant structure created using space colonization algorithm - 15%  See: [https://www.youtube.com/watch?v=kKT0v3qhIQY](https://www.youtube.com/watch?v=kKT0v3qhIQY)
 
 I am open to other suggestions, please send me an email if you have any other ideas you want to do.
 
