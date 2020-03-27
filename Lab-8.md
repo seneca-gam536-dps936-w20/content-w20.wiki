@@ -27,6 +27,7 @@ The above would generate a circular track composed of 8 "left" track pieces.
 
 ## Example 2:
 
+```
  theTrack = #("straight", "straight","right","right","right","right","straight","straight","right", "right", "right", "right")
  generateRail theTrack
 ```
