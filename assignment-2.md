@@ -76,3 +76,7 @@ fn generate codeString numGenerations
 fn substitute codeString
 fn draw codeString
 ```
+
+## References:
+
+* [The algorithmic Beauty of Plants](http://algorithmicbotany.org/papers/abop/abop.pdf)
